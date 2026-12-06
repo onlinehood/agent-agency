@@ -5,7 +5,7 @@
 AgentAgency는 사용자가 AI 에이전트 조직을 구성하고 목표를 지시하면, 진행자 AI와 개별 에이전트가 Telegram에서 실제로 토론·분업·실행·검증·보고하는 **오픈소스 자체 호스팅 멀티 에이전트 운영 플랫폼**입니다. 첫 업무 유형은 소프트웨어 개발(Coding Agency)입니다.
 
 - 설치: [설치 가이드](docs/INSTALL.md) · 기능: [기능 안내](docs/features.md)
-- 요구사항: [PRD](docs/prd/AgentAgency_PRD.md) · 구현 현황: [요구사항별 구현 상태](docs/requirements-status.md)
+- 요구사항: [PRD](docs/prd/AgentAgency_PRD.md) · 구현 현황: [요구사항별 구현 상태](docs/requirements-status.md) · 로드맵 참고: [Claude Code Projects·Channels 비교](docs/landscape-claude-code.md)
 - 구조: [아키텍처](docs/architecture.md) · 배포: [클라우드 중립 배포 가이드](docs/deployment.md) · 기술 검증: [실행기 검증 기록](docs/phase0-verification.md)
 
 ## 무엇을 하나요
